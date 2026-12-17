@@ -1,0 +1,13 @@
+*.vcd
+*.vvp
+*.wdb
+*.jou
+*.log
+*.str
+.Xil/
+.cache/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
